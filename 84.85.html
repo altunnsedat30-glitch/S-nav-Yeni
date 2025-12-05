@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eğitim Platformu</title>
+    <style>
+        /* Sadece temel okunurluk için minimum stil */
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+        header { background-color: #fff; padding: 10px 0; border-bottom: 1px solid #ddd; }
+        nav { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        nav .logo { font-size: 24px; font-weight: bold; }
+        nav a { text-decoration: none; color: #333; margin-left: 20px; }
+        .hero { text-align: center; padding: 60px 20px; background-color: #eef; }
+        .hero h2 { margin-bottom: 30px; }
+        .hero button { background-color: #007bff; color: white; padding: 10px 25px; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; }
+        .courses-section { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+        .courses-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; margin-top: 20px; }
+        .course-card { background-color: #fff; border: 1px solid #ddd; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); display: flex; align-items: flex-start; }
+        .course-card img { width: 100px; height: 100px; object-fit: cover; margin-right: 20px; border-radius: 4px; }
+        .course-info h3 { margin-top: 0; }
+        .course-info p { font-size: 14px; color: #555; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Eğitim Platformu</div>
+            <div>
+                <a href="#">Ana Sayfa</a>
+                <a href="#">Kurslar</a>
+                <a href="#">Eğitmenler</a>
+                <a href="#">İletişim</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Öğrenmeye Hazır mısınız?</h2>
+        <button>Hemen Başla</button>
+        <p>En iyi eğitmenlerle interaktif dersleri keşfedin.</p>
+    </section>
+
+    <section class="courses-section">
+        <h2>Tüm Kurslar</h2>
+        
+        <div class="courses-grid">
+            <div class="course-card">
+                <img src="indir.jpg" alt="Web Geliştirme">
+                <div class="course-info">
+                    <h3>Web Geliştirme 101</h3>
+                    <p>Temel web geliştirme konularını öğrenin. HTML ve CSS ile başlayın.</p>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <img src="indir (1).jpg" alt="Mobil Uygulama">
+                <div class="course-info">
+                    <h3>Mobil Uygulama Geliştirme</h3>
+                    <p>iOS ve Android için mobil uygulama geliştirme becerilerini öğrenin.</p>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <img src="indir (2).jpg" alt="Python Programlama">
+                <div class="course-info">
+                    <h3>Python Programlama</h3>
+                    <p>Python dilini öğrenerek yazılım geliştirme dünyasına adım atın.</p>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <img src="veritabani-yonetim-sistemi-nedir-min-1.png" alt="Veritabanı Yönetimi">
+                <div class="course-info">
+                    <h3>Veritabanı Yönetimi</h3>
+                    <p>SQL ve NoSQL veritabanlarını etkili bir şekilde yönetmeyi öğrenin.</p>
+                </div>
+            </div>
+            
+            <div class="course-card">
+                <img src="indir (3).jpg" alt="Veri Bilimi">
+                <div class="course-info">
+                    <h3>Veri Bilimi Temelleri</h3>
+                    <p>Veri analizi ve makine öğrenmesi konularına giriş yapın.</p>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <img src="indir (4).jpg" alt="UX/UI Tasarımı">
+                <div class="course-info">
+                    <h3>Kullanıcı Deneyimi (UX/UI) Tasarımı</h3>
+                    <p>Kullanıcı deneyimi (UX) ve kullanıcı arayüzü (UI) tasarımı konularını keşfedin.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer style="background-color: #333; color: white; padding: 20px; text-align: center;  bottom: 0; width: 100%;">
+        <p>Alt Menü / Video Çubuğu Alanı</p>
+    </footer>
+
+</body>
+</html>

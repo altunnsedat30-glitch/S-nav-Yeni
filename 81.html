@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            background-color: aqua;
+            width: 100px;
+            height: 100px;
+            flex: 1;
+            line-height: 100px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 30px;
+        }
+        .container {
+            display: flex;
+            gap: 10px;
+        }
+        @media (min-width: 320px) and (max-widht:480px) {
+            body {
+                background-color: red;
+            }
+            .box:nth-child(3),
+            .box:nth-child(2) {
+                display: none;
+            }
+        }
+        @media (min-width: 481px) and (max-widht:768px) {
+            body {
+                background-color: blue;
+            }
+            .box:nth-child(3) {
+                display: none;
+            }
+        }
+        @media (min-width: 769px) and (max-widht:1024px) {
+            body {
+                background-color: green;
+            }
+        }
+        @media (min-width: 1025px) and (max-widht:1200px) {
+            body {
+                background-color: yellow;
+            }
+        }
+        @media (min-width: 1201px) {
+            body {
+                background-color: black;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</div>
+    </div>
+</body>
+</html>
